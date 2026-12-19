@@ -1,6 +1,16 @@
 {
   "owner": "HatsuneMiku3939",
   "repo": "direnv-action",
-  "version": "",
-  "url": "https://github.com/HatsuneMiku3939/direnv-action"
+  "version": "v1.4.14",
+  "commit_sha": "1c38f97a6872383778e69bb148961ff04d806cba",
+  "url": "https://github.com/HatsuneMiku3939/direnv-action",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/HatsuneMiku3939/direnv-action/v1.4.14/sha256-a5afdc96b919e63e307d539e13ca2d45858c84fe33be64ae88c4bfd69effdd8d.tar.gz",
+    "sha256": "a5afdc96b919e63e307d539e13ca2d45858c84fe33be64ae88c4bfd69effdd8d",
+    "size_bytes": 1455568
+  }
 }
